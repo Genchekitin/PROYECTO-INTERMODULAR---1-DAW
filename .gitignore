@@ -1,0 +1,37 @@
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs y Editores
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+
+# Java
+*.class
+*.jar
+*.war
+target/
+bin/
+out/
+
+# Bases de datos
+*.sql~
+*.backup
+mysql-data/
+
+# Logs
+*.log
+logs/
+
+# Configuración local
+config.properties
+*.env
+
+# Archivos temporales
+*.tmp
+*.temp
+*.cache
