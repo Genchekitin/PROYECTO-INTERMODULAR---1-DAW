@@ -1,149 +1,193 @@
-**Información acerca del proyecto intermodular.**
+<div align="center">
 
+# 🎮 Bit-Love
+### Portal Web de Gaming Retro
 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-Tienda de Videojuegos - Bit-Love
+**Proyecto Intermodular 1º DAW - The Power Business School**
 
-##### **Descripción**
 
-Bit-Love es un proyecto intermodular de 1º DAW que consiste en el desarrollo de una tienda online de videojuegos en formato físico.
 
+---
 
+##  Descripción
 
-El objetivo del proyecto es simular el funcionamiento de una tienda real, permitiendo la visualización de un catálogo de productos, la gestión de pedidos y el almacenamiento de información mediante una base de datos.
+**Bit-Love** es una tienda online de videojuegos retro en formato físico, desarrollada como proyecto intermodular de 1º de Desarrollo de Aplicaciones Web.
 
+El proyecto simula el funcionamiento de una tienda real, permitiendo:
+-  Visualización de catálogo de productos gaming retro
+-  Gestión de productos y pedidos
+-  Almacenamiento de información mediante base de datos relacional
+-  Integración completa: Frontend (HTML/CSS) + Backend (Java) + Base de datos (MySQL)
 
+---
 
-La aplicación integra una parte visual (web), una aplicación desarrollada en Java y una base de datos relacional conectada mediante JDBC, permitiendo la gestión de la información de la tienda y simulando un entorno real de desarrollo.
+##  Objetivo del Proyecto
 
+Aplicar de forma integrada los conocimientos adquiridos en los distintos módulos del ciclo DAW, simulando un entorno profesional real.
 
+###  Módulos Integrados
 
+<details>
+<summary><b> Lenguajes de Marcas y Sistemas de Gestión de Información</b></summary>
+<br>
+Desarrollo de la interfaz web mediante HTML5 y CSS3, creando:
 
+- Estructura semántica correcta
+- Navegación funcional entre páginas
+- Diseño visual coherente con temática retro
+- Responsive design (móvil, tablet, escritorio)
+</details>
 
+<details>
+<summary><b> Bases de Datos</b></summary>
+<br>
+Diseño y creación de base de datos relacional en MySQL que modela:
 
+- Clientes y usuarios
+- Catálogo de productos
+- Pedidos y detalles de pedido
+- Sistema de envíos
 
-##### **Objetivo del proyecto**
+**Nota:** Diseñada adaptándose al nivel de 1º DAW. Algunos elementos como plataforma y género se han agrupado en la tabla `categorías` para evitar complejidad excesiva.
 
+Scripts disponibles en `/SQL`
+</details>
 
+<details>
+<summary><b> Programación</b></summary>
+<br>
+Aplicación Java con:
 
-El objetivo del proyecto es aplicar de forma integrada los conocimientos adquiridos en los distintos módulos del ciclo de Desarrollo de Aplicaciones Web, simulando un entorno profesional real.
+- Programación Orientada a Objetos
+- Gestión de productos y pedidos (CRUD completo)
+- Conexión a base de datos mediante JDBC
+- Lógica de negocio implementada
+</details>
 
+<details>
+<summary><b>🔧 Entornos de Desarrollo</b></summary>
+<br>
 
+- Control de versiones con Git y GitHub
+- Organización del proyecto en repositorio
+- Commits estructurados y descriptivos
+- Documentación técnica
+</details>
 
-A través del desarrollo de la tienda online Bit-Love, se trabajan los siguientes módulos:
+<details>
+<summary><b> Sistemas Informáticos</b></summary>
+<br>
+Definición del entorno de ejecución:
 
+- Sistema operativo y requisitos de hardware
+- Instalación y configuración de software necesario
+- Documentación del entorno técnico
+</details>
 
+<details>
+<summary><b> MPO - Ampliación de Programación</b></summary>
+<br>
 
-* ###### **Lenguajes de Marcas y Sistemas de Gestión de Información:**
+- Aplicación de principios de POO avanzados
+- Organización del código en capas (MVC)
+- Implementación de patrones de diseño (DAO)
+- Buenas prácticas de desarrollo
+</details>
 
-Desarrollo de la interfaz web mediante HTML y CSS, creando una estructura semántica, navegación funcional y un diseño visual coherente y responsive.
+<details>
+<summary><b> Itinerario Personal para la Empleabilidad I</b></summary>
+<br>
 
+- Desarrollo de perfil profesional
+- Portfolio de proyecto
+- Reflexión sobre competencias adquiridas
+- Presentación del trabajo realizado
+</details>
 
+---
 
+##  Tecnologías Utilizadas
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,java,mysql,git,github,vscode" />
+</p>
 
-* ###### **Bases de Datos**
+- **Frontend:** HTML5, CSS3, JavaScript
+- **Backend:** Java (JDK 17)
+- **Base de Datos:** MySQL 8.0
+- **Conexión BD:** JDBC
+- **Control de Versiones:** Git & GitHub
+- **IDE:** Visual Studio Code, IntelliJ IDEA
 
-Diseño y creación de una base de datos relacional que modela el funcionamiento de la tienda, incluyendo entidades como productos, usuarios y pedidos, así como sus relaciones.
+---
 
-Está diseñada en MySQL y modela el funcionamiento de la tienda, incluyendo clientes, productos, pedidos y envíos.
+---
 
-Se incluyen scripts SQL con la estructura, datos de ejemplo y consultas en la carpeta 
-/SQL.
+## ✨ Funcionalidades Principales
 
-La base de datos se ha diseñado , adaptándose al nivel de 1º DAW.
+- ✅ **Catálogo de productos:** Visualización de videojuegos retro organizados por consola y género
+- ✅ **Gestión de productos:** Alta, baja, modificación y consulta (CRUD completo)
+- ✅ **Gestión de pedidos:** Sistema de pedidos con detalles
+- ✅ **Base de datos relacional:** Modelo normalizado con relaciones 1:N y N:M
+- ✅ **Diseño responsive:** Adaptado a móvil, tablet y escritorio
+- ✅ **Conexión JDBC:** Integración Java-MySQL con PreparedStatements
 
-Por este motivo, algunos elementos como la plataforma y el género se han agrupado dentro de la misma tabla (categoría), con el objetivo de evitar una estructura excesivamente compleja.
+---
 
+##  Documentación
 
+La documentación completa del proyecto se encuentra en la carpeta `/DOCS`:
 
-* ###### **Programación**
+- **Base de Datos:** Diagramas E/R, modelo relacional, scripts SQL
+- **Programación:** Documentación del código Java, diagramas de clases
+- **Sistemas:** Requisitos técnicos, instalación y configuración
+- **Empleabilidad:** Perfil profesional, portfolio, reflexión personal
 
-Desarrollo de una aplicación en Java que permite gestionar la información de la tienda (productos, pedidos, etc.), implementando lógica de negocio y operaciones CRUD.
+---
 
+##  Aprendizajes Clave
 
+Durante el desarrollo de este proyecto he aprendido:
 
+-  Crear una aplicación web completa desde cero
+-  Diseñar y gestionar bases de datos relacionales
+-  Programar en Java aplicando POO
+-  Conectar backend con base de datos mediante JDBC
+-  Trabajar con control de versiones (Git/GitHub)
+-  Documentar proyectos de forma profesional
+-  Gestionar tiempo y recursos en proyectos complejos
 
+---
 
-* ###### **Entornos de Desarrollo**
+##  Futuras Mejoras
 
-Uso de herramientas de control de versiones como Git y GitHub, organización del proyecto en repositorio y seguimiento del desarrollo mediante commits estructurados.
+- [ ] Migrar frontend a React.js
+- [ ] Crear API REST con Spring Boot
+- [ ] Implementar sistema de autenticación de usuarios
+- [ ] Añadir carrito de compra funcional
+- [ ] Integrar pasarela de pago
+- [ ] Desplegar en servidor cloud (AWS/Azure)
+- [ ] Añadir panel de administración
 
+---
 
+## 👤 Autor
 
+**Sergio Romo Miguel**  
+Estudiante de Desarrollo de Aplicaciones Web  
+The Power Business School - Promoción 2024-2026
 
+---
 
-* ###### **Sistemas Informáticos**
+## 📄 Licencia
 
-Definición del entorno de ejecución necesario para el proyecto, incluyendo sistema operativo, requisitos de hardware, instalación de software y configuración básica.
+Este proyecto ha sido desarrollado con fines educativos como parte del ciclo formativo de Desarrollo de Aplicaciones Web.
 
-
-
-
-
-* ###### **Módulo Profesional Optativo (MPO) – Ampliación de Programación**
-
-Mejora de la estructura del código aplicando principios de programación orientada a objetos, organización en capas y buenas prácticas de desarrollo.
-
-
-
-
-
-* ###### **Itinerario Personal para la Empleabilidad I**
-
-Desarrollo de un perfil profesional inicial, presentación del proyecto como parte de un portfolio y reflexión sobre los conocimientos adquiridos y las competencias desarrolladas.
-
-
-
-
-
-
-
-
-
-##### **Tecnologías utilizadas**
-
-
-
-* HTML5
-* CSS3
-* Java
-* MySQL
-* JDBC
-* GitHub
-
-
-
-##### 
-
-##### **Estructura del proyecto**
-
-/WEB → Parte visual (HTML y CSS)
-
-/SRC → Código Java
-
-/SQL → Scripts de base de datos
-
-/DOCS → Documentación
-
-
-
-
-
-##### **Funcionalidades**
-
-* Visualización de catálogo de videojuegos
-* Gestión de productos
-* Gestión de pedidos
-* Consultas a base de datos
-
-
-
-Autor
-
-Estudiante de DAW - Sergio Romo Miguel
-
-
-
-
+---
 
